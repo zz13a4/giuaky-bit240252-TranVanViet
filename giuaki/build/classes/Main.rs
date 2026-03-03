@@ -1,0 +1,1 @@
+com.mycompany.giuaki.Main
